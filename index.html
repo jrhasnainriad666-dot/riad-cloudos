@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="RIAD CLOUD — simple, reliable cloud infrastructure.">
+  <title>RIAD CLOUD — Your Cloud. Your Infrastructure.</title>
+  <style>
+    :root{--bg:#071426;--panel:#0d2038;--panel2:#102945;--line:#1c3856;--text:#eef6ff;--muted:#9bb0c8;--blue:#5da9ff;--cyan:#55e0d0;--gold:#ffc66d}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0,#12365c 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid #ffffff12}.brand{font-weight:850;letter-spacing:.12em}.brand span{color:var(--cyan)}.links{display:flex;gap:22px;color:var(--muted);font-size:14px}.btn{border:0;border-radius:12px;padding:12px 17px;background:linear-gradient(120deg,var(--blue),var(--cyan));color:#041321;font-weight:800;cursor:pointer}.btn.secondary{background:#132b46;color:var(--text);border:1px solid var(--line)}.hero{padding:78px 0 58px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.15em;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(40px,7vw,70px);line-height:1.04;letter-spacing:-.04em;margin:14px 0}.hero p,.muted{color:var(--muted)}.hero p{max-width:590px;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.visual{border:1px solid var(--line);background:linear-gradient(145deg,#102b49,#09192b);border-radius:24px;padding:25px;box-shadow:0 25px 80px #0005}.orb{width:118px;height:118px;margin:8px auto 20px;border-radius:36px;display:grid;place-items:center;background:linear-gradient(145deg,#65b8ff,#52e0d1);color:#06203a;font-size:48px;box-shadow:0 0 55px #55dcca55}.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{background:#ffffff08;border:1px solid #ffffff12;border-radius:14px;padding:14px}.stat b{display:block;font-size:21px}.stat small{color:var(--muted)}section{padding:48px 0}.sectionhead{margin-bottom:22px}.sectionhead h2{font-size:30px;margin:4px 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(150deg,var(--panel),#0a1a2c);border:1px solid var(--line);border-radius:18px;padding:22px}.ico{font-size:25px}.card h3{margin:9px 0 5px}.card p{color:var(--muted);margin:0}.price{font-size:26px;font-weight:850;margin:12px 0}.tag{display:inline-block;border:1px solid #2a5478;border-radius:99px;padding:4px 9px;color:var(--cyan);font-size:11px;font-weight:800}.cta{border:1px solid #245078;background:linear-gradient(110deg,#102c4b,#0c2037);border-radius:22px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer{padding:28px 0;color:var(--muted);border-top:1px solid #ffffff12;font-size:13px}.view{display:none;min-height:75vh;padding:40px 0}.view.active{display:block}.dashhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}.dashgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.wide{grid-column:1/-1}.table{width:100%;border-collapse:collapse}.table td,.table th{padding:12px;border-bottom:1px solid var(--line);text-align:left}.table th{color:var(--muted);font-size:12px}.form{max-width:420px;margin:30px auto}.form input{width:100%;padding:13px;margin:7px 0 14px;background:#07182a;border:1px solid var(--line);border-radius:10px;color:white}.notice{font-size:12px;color:var(--gold);margin-top:14px}
+    @media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:52px 0 35px}.cards,.dashgrid{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}.visual{max-width:520px;width:100%;margin:auto}.table{font-size:13px}}
+  </style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#" onclick="show('home')">RIAD <span>CLOUD</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#about">About</a></nav>
+  <button class="btn secondary" onclick="show('login')">Customer Login</button>
+</header>
+
+<main id="home" class="wrap view active">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Cloud infrastructure, made simple</div>
+      <h1>Your Cloud.<br><span style="color:var(--cyan)">Your Infrastructure.</span></h1>
+      <p>Build, manage and monitor your digital infrastructure from one simple place. Welcome to the first step of RIAD CLOUD.</p>
+      <div class="actions"><a class="btn" href="#services">Explore Services</a><button class="btn secondary" onclick="show('login')">Open Dashboard →</button></div>
+    </div>
+    <div class="visual">
+      <div class="orb">☁</div>
+      <div class="statgrid">
+        <div class="stat"><b>24/7</b><small>Designed for availability</small></div>
+        <div class="stat"><b>Secure</b><small>Security-first roadmap</small></div>
+        <div class="stat"><b>One</b><small>Unified control panel</small></div>
+        <div class="stat"><b>Global</b><small>Cloud-ready architecture</small></div>
+      </div>
+    </div>
+  </div>
+  <section id="services">
+    <div class="sectionhead"><div class="eyebrow">What we're building</div><h2>Cloud services</h2><p class="muted">The initial service catalogue. Availability will be enabled as infrastructure is deployed.</p></div>
+    <div class="cards">
+      <article class="card"><div class="ico">▣</div><h3>Cloud VPS</h3><p>Virtual servers for websites, apps and development workloads.</p></article>
+      <article class="card"><div class="ico">◈</div><h3>Cloud Storage</h3><p>A planned place to store and organize your digital files.</p></article>
+      <article class="card"><div class="ico">⌁</div><h3>Network Services</h3><p>Private connectivity and network management tools.</p></article>
+    </div>
+  </section>
+  <section id="pricing">
+    <div class="sectionhead"><div class="eyebrow">Transparent plans</div><h2>Simple starting plans</h2></div>
+    <div class="cards">
+      <article class="card"><span class="tag">STARTER</span><h3>Sandbox</h3><div class="price">Coming soon</div><p>For learning, testing and small projects.</p></article>
+      <article class="card"><span class="tag">POPULAR</span><h3>Developer</h3><div class="price">Coming soon</div><p>For developers building and deploying apps.</p></article>
+      <article class="card"><span class="tag">BUSINESS</span><h3>Business</h3><div class="price">Coming soon</div><p>For production workloads and teams.</p></article>
+    </div>
+  </section>
+  <section id="about"><div class="cta"><div><div class="eyebrow">RIAD CLOUD</div><h2 style="margin:5px 0">Infrastructure starts here.</h2><div class="muted">A new cloud platform in development.</div></div><button class="btn" onclick="show('login')">Customer Area</button></div></section>
+</main>
+
+<main id="login" class="wrap view">
+  <div class="card form">
+    <div class="eyebrow">Customer portal</div><h2>Welcome back</h2><p class="muted">Customer sign-in will be connected after secure authentication is configured.</p>
+    <label>Email address</label><input type="email" placeholder="you@example.com" disabled>
+    <label>Password</label><input type="password" placeholder="Password" disabled>
+    <button class="btn" style="width:100%" disabled>Sign in — coming soon</button>
+    <p class="notice">Demo interface only. Do not enter or send passwords here.</p>
+    <p><button class="btn secondary" onclick="show('home')">← Back to website</button></p>
+  </div>
+</main>
+
+<main id="customer" class="wrap view">
+  <div class="dashhead"><div><div class="eyebrow">Customer portal · Preview</div><h2>My Dashboard</h2></div><button class="btn secondary" onclick="show('home')">Log out</button></div>
+  <div class="dashgrid">
+    <div class="card"><div class="muted">Active services</div><h2>0</h2></div><div class="card"><div class="muted">Monthly usage</div><h2>—</h2></div><div class="card"><div class="muted">Open tickets</div><h2>0</h2></div>
+    <div class="card wide"><h3>My services</h3><p class="muted">No services yet. Cloud products will appear here after launch.</p></div>
+  </div>
+</main>
+
+<main id="admin" class="wrap view">
+  <div class="dashhead"><div><div class="eyebrow">Internal preview · Not secured</div><h2>Admin Overview</h2></div><button class="btn secondary" onclick="show('home')">Back</button></div>
+  <div class="dashgrid">
+    <div class="card"><div class="muted">Customers</div><h2>0</h2></div><div class="card"><div class="muted">Provisioned servers</div><h2>0</h2></div><div class="card"><div class="muted">Support tickets</div><h2>0</h2></div>
+    <div class="card wide"><h3>Platform status</h3><table class="table"><tr><th>Component</th><th>Status</th></tr><tr><td>Public website</td><td>Prototype</td></tr><tr><td>Authentication</td><td>Not connected</td></tr><tr><td>Billing</td><td>Not connected</td></tr><tr><td>Cloud compute API</td><td>Not connected</td></tr></table></div>
+  </div>
+  <p class="notice">Admin preview is not protected by authentication. Do not publish sensitive data or use this as a real admin panel.</p>
+</main>
+
+<footer class="footer"><div class="wrap">© <span id="year"></span> RIAD CLOUD. All rights reserved. <span style="float:right">Built for the future.</span></div></footer>
+<script>
+  function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));const target=document.getElementById(id);if(target)target.classList.add('active');window.scrollTo(0,0)}
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
